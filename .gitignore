@@ -1,0 +1,22 @@
+# Node Dependencies
+client/node_modules/
+client/dist/
+node_modules/
+dist/
+
+# Go build artifacts
+server/app
+server/bin/
+*.exe
+*.dll
+*.out
+
+# OS files
+.DS_Store
+.vscode/
+
+# Environment files
+client/.env
+server/.env
+.env
+*.env
