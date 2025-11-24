@@ -15,4 +15,10 @@ func SetupProtectedRoutes(router *gin.Engine, client *mongo.Client){
 	router.GET("/recommendedmovies", controller.GetRecommendedMovies(client))
 	router.PATCH("/updatereview/:imdb_id", controller.AdminReviewUpdate(client))
 
+	router.POST("/addevent", controller.CreateEvent(client))
+	router.GET("/event/:event_id", controller.GetEvent(client))
+	router.PATCH("/updateevent/:event_id", controller.UpdateEvent(client))
+	router.DELETE("/event/:event_id", controller.DeleteEvent(client))
+
+
 }

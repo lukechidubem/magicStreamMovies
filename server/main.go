@@ -68,6 +68,8 @@ func main() {
 		}
 	}()
 
+	// v1 := router.Group("/api/v1") 
+
 	routes.SetupUnProtectedRoutes(router, client)
 	routes.SetupProtectedRoutes(router, client)
 
